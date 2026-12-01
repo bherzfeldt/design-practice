@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design System v1: token preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All colors come from this one file -->
+  <link rel="stylesheet" href="styles/globals.css">
+  <style>
+    body { margin: 0; font-family: var(--font-sans); background: var(--background); color: var(--foreground); }
+    main { max-width: 880px; margin: 0 auto; padding: 32px 24px; }
+    h1 { font-size: 30px; line-height: 36px; font-weight: 600; margin: 0 0 8px; }
+    p { color: var(--muted-foreground); margin: 0 0 24px; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .swatch { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-size: 12px; }
+    .chip { height: 56px; }
+    .name { padding: 8px; }
+    .btn { font: inherit; font-size: 14px; font-weight: 500; height: 36px; padding: 0 14px; border-radius: calc(var(--radius) - 2px); border: 0; background: var(--primary); color: var(--primary-foreground); margin-top: 24px; }
+    .btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+    button.toggle { font: inherit; font-size: 12px; background: none; border: 1px solid var(--border); color: var(--foreground); border-radius: 6px; padding: 4px 10px; cursor: pointer; float: right; }
+  </style>
+</head>
+<body>
+  <main>
+    <button class="toggle" onclick="document.documentElement.classList.toggle('dark')">Toggle dark mode</button>
+    <h1>Design System v1</h1>
+    <p>Every color on this page is read from styles/globals.css.</p>
+
+    <div class="grid">
+      <div class="swatch"><div class="chip" style="background: var(--primary)"></div><div class="name">primary</div></div>
+      <div class="swatch"><div class="chip" style="background: var(--secondary)"></div><div class="name">secondary</div></div>
+      <div class="swatch"><div class="chip" style="background: var(--muted)"></div><div class="name">muted</div></div>
+      <div class="swatch"><div class="chip" style="background: var(--destructive)"></div><div class="name">destructive</div></div>
+      <div class="swatch"><div class="chip" style="background: var(--border)"></div><div class="name">border</div></div>
+      <div class="swatch"><div class="chip" style="background: var(--ring)"></div><div class="name">ring</div></div>
+    </div>
+
+    <button class="btn">Primary button</button>
+  </main>
+</body>
+</html>
