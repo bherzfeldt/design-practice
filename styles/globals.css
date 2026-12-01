@@ -26,6 +26,14 @@
   --input: #e5e5e5;
   --ring: #263743;
 
+  /* Added from the AI review canvas */
+  --header: #0C287B;
+  --header-foreground: #ffffff;
+  --selected-surface: #F7F1E6;
+  --selected-muted-foreground: #5c5c5c;
+  --success: #166534;
+  --destructive-text: #b91c1c;
+
   --font-sans: "Inter", system-ui, sans-serif;
 }
 
@@ -48,4 +56,10 @@
   --border: #ffffff1a;
   --input: #ffffff26;
   --ring: #7d97a8;
+
+  /* Added from the AI review canvas (header stays the same in dark) */
+  --selected-surface: #2b2418;
+  --selected-muted-foreground: #a3a3a3;
+  --success: #4ade80;
+  --destructive-text: #f87171;
 }
